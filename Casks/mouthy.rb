@@ -1,6 +1,6 @@
 cask "mouthy" do
-  version "0.5.0"
-  sha256 "c59f96d209a017e3030d08842cad682fe5030e33df551d431d29e779e2b56393"
+  version "0.6.0"
+  sha256 "7cdf586439931a7f3c97196ffda59f7f3f7093296cd3de9cd6d0e5b4586ca9d4"
 
   url "https://github.com/azizi-a/mouthy/releases/download/v#{version}/Mouthy_#{version}_aarch64.dmg"
   name "Mouthy"
